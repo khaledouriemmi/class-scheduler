@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Source Class Scheduler</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script src="js/components/TimeRangeSelector.js"></script>
+  <script src="js/components/CourseList.js"></script>
+  <script src="js/components/ScheduleGrid.js"></script>
+  <script src="js/components/FeedbackPanel.js"></script>
+  <script src="js/App.js"></script>
+  <script>
+    // Initialize the app after all components are loaded
+    document.addEventListener('DOMContentLoaded', () => {
+      ReactDOM.createRoot(document.getElementById('root')).render(
+        React.createElement(React.StrictMode, null,
+          React.createElement(App)
+        )
+      );
+    });
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
